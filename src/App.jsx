@@ -493,7 +493,7 @@ export default function App() {
       <main className="w-full px-6 py-6">
         {tab === 'sim' && (
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-6 items-start">
-            <aside className="lg:col-span-3 space-y-5">
+            <aside className="lg:col-span-3 space-y-5 lg:sticky lg:top-20 lg:max-h-[calc(100vh-6rem)] lg:overflow-y-auto lg:pr-2">
               <div className="bg-slate-900 border border-slate-800 rounded-2xl p-4 shadow-xl">
                 <h2 className="text-xs font-bold uppercase tracking-wider text-slate-400 mb-3">
                   Módulos de Vigilancia Territorial
@@ -782,4 +782,5 @@ export default function App() {
     </div>
   );
 }
+
 
